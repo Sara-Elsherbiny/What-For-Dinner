@@ -1,0 +1,258 @@
+:root {
+    --accent-color: #FD3C2E;
+}
+
+.bg-color-accent {
+    background-color: var(--accent-color);
+}
+
+.color-text-accent {
+    color: #F54900;
+}
+
+.color-text {
+    color: #FF6900;
+}
+
+.color-gold {
+    color: gold;
+}
+.warn-text{
+    color: #9F0712;
+}
+.color-dan{
+    color: #EA212A;
+}
+
+.bg-icon {
+    background-color: #f1e9c2;
+}
+
+.border-bg {
+    border: 3px solid #FFFAEB;
+}
+.warn-bg{
+    background-color: #FEF2F2;
+}
+
+.transition-3 {
+    transition: .3s;
+}
+
+.w-80 {
+    width: 80%;
+}
+
+.box-shadow {
+    box-shadow: 0px 0px 6px 0px black;
+}
+.border-bottom-black{
+    border-bottom:1px solid gray ;
+}
+
+/* ! start Navbar */
+.img-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid gold;
+    margin-left: 20px;
+}
+
+nav .container-fluid {
+    box-shadow: 0px 0px 6px 0px black;
+}
+.colored-i-fixed{
+    color: #F54A00;
+}
+.colored-i:hover {
+    color: #F54A00;
+    cursor: pointer;
+}
+.bg-orange{
+    background: #FFEDD4;
+    border-radius: 10px;
+}
+.color-dark-orange{
+color: #E17100;
+}
+.bg-ee{
+    background-color: #f3f0f0;
+}
+.bg-blue{
+    background-color: #DBEAFE;
+}
+.dumble-col{
+    color: #155DFC;
+
+}
+.colored-wheat{
+    color: #D08700;
+}
+.bg-wheat{
+    background-color: #FEF9C2;
+}
+.colored-drop{
+    color: #E7000B;
+}
+.bg-drop{
+    background-color: #FFE2E2;
+}
+.bg-green{
+    background-color: #DBFCE7;
+}
+.color-cube{
+    color: #E60076;
+}
+.bg-cube{
+    background-color: #FCE7F3;
+}
+.border-radius-10{
+    border-radius: 10px;
+}
+.bg-chefs{
+    background-color: #FFFBEB;
+}
+/* ! End Navbar */
+/* #9F0712 */
+.content-sec {
+    min-height: calc(100vh - 124.8px);
+    background-color: #FFFBEB;
+    margin-top: 5px;
+}
+
+.content-sec .row>* {
+    padding-left: 0px;
+}
+
+.row-content {
+    height: 700px;
+}
+
+.img-meal {
+    object-fit: cover;
+    height: 700px;
+    /* height: 200px; */
+    /* scale: 1.8; */
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 0px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 0px;
+}
+
+.abs-1 {
+    top: 20px;
+    left: 40px;
+}
+
+.abs-2 {
+    bottom: 20px;
+    left: 50px;
+}
+
+.abs-3 span {
+    color: #028337;
+    background-color: #DBFCE7;
+    padding: 5px 10px;
+    border-radius: 20px;
+    width: fit-content;
+}
+
+.abs-4 span {
+    color: #2555E8;
+    background-color: #DBEAFE;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.warning {
+    border-left: 5px solid #FB2C36;
+    border-radius: 10px;
+    padding: 20px 30px;
+}
+.warning-2{
+     border-radius: 10px;
+    padding: 20px 30px;
+    border-left: 5px solid #FFB900;
+
+}
+/* ! nav and tabs */
+.nav-link {
+    
+    color: #364153;
+   
+}
+
+.nav-tabs {
+ 
+    --bs-nav-tabs-border-color: none;
+    --bs-nav-tabs-link-hover-border-color:none;
+    --bs-nav-tabs-link-active-color:#F54900;
+    --bs-nav-tabs-link-active-bg: transparent;
+    --bs-nav-tabs-link-active-border-color:none;
+    border-bottom: none;
+}
+.nav {
+   
+    --bs-nav-link-hover-color:#364153;
+
+}
+.nav-tabs .nav-link {
+    border:none;
+}
+.text-gray{
+    color: gray;
+}
+ 
+ .nav-link.active{
+    border-bottom: 2px solid salmon;
+}
+.nav-link.active i{
+    color:#F54A00 ;
+}
+.span-num{
+    margin-top: 30px;
+    background-color: #FF6900;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    padding-left: 10px;
+    padding-top: 2px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+.span-num-2{
+    background-color: #FF6900;
+    color: white;
+    border-radius: 20px;
+    /* width: 50px; */
+    /* height: 50px; */
+     /* padding-left: 10px;
+    padding-top: 2px;
+    margin-right: 10px; */
+    padding: 5px 15px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.btn-change{
+    background: #e03a40;
+background: linear-gradient(288deg, rgba(224, 58, 64, 1) 0%, rgba(255, 102, 0, 1) 100%);
+transition: .4s;
+}
+.btn-change:hover{
+    scale: 1.1;
+    background: #EB1200;
+background: linear-gradient(288deg, rgba(235, 18, 0, 1) 0%, rgba(245, 71, 0, 1) 100%);
+}
+/* ! end nav and tabs */
+.icons-hove{
+    transition: .3s;
+}
+.icons-hover:hover {
+    background-color: #FFD6A7;
+    cursor: pointer;
+
+}
